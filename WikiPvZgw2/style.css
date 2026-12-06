@@ -1,0 +1,35 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+    --cor-fundo-background: #000000;
+    --cor-fundo-titulo: #898987;
+    --cor-paragrafos: #FFDF00;
+}
+body{
+    background-color: var(--cor-fundo-background);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 400px;
+}
+h1{
+        margin-bottom: 5px;
+        text-align: center;
+}
+p{
+    margin-bottom: 5px;
+    text-align: center;
+    color: var(--cor-paragrafos);
+}
+img{
+    max-width: 400px;
+}
+.foto1{
+    margin-left: 15px;
+    max-width: 600px;
+    border-radius: 10px;    
+}
